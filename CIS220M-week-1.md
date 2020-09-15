@@ -8,4 +8,4 @@ Messed around with git, GitHub, text editors, IDE’s, and of course Canvas. I w
 
 As for the essential tools: Everyone is on GitHub. If you’re not, you’re noone.
 
-Video`https://youtu.be/7w59Zrxps0Y`
+Video: https://youtu.be/7w59Zrxps0Y
