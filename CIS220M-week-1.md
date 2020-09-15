@@ -7,3 +7,5 @@ This week I learned that OOP is a paradigm, and not a strict protocol for the ne
 Messed around with git, GitHub, text editors, IDE’s, and of course Canvas. I watched those videos and I got a timer. I still feel very lost when it comes to the tools we will be using but perhaps more will be elucidated as we progress.
 
 As for the essential tools: Everyone is on GitHub. If you’re not, you’re noone.
+
+Video`https://youtu.be/7w59Zrxps0Y`
