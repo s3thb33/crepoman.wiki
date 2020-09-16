@@ -9,3 +9,5 @@ Messed around with git, GitHub, text editors, IDE’s, and of course Canvas. I w
 As for the essential tools: Everyone is on GitHub. If you’re not, you’re noone.
 
 Video: https://youtu.be/7w59Zrxps0Y
+    (I think my audio is a bit low this week; I apologize.
+    Getting used to a new microphone at the moment as well)
