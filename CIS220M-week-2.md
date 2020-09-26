@@ -7,7 +7,6 @@ I don't see why an object couldn't be made up of just methods, acting on itself 
 An object consisting solely of attributes sounds like encapsulated data to me. I don't know anything about data structuring, but an object made up just of attributes seems an efficient and potentially secure way of storing data. The strategy also lends itself to a modular structure where data can be "passed around" in the system.
 Encapsulation is packaging data or methods in an object so it can be used wherever it's needed without having to go searching for all its parts every time.
 
-Youtube:
 UML allows one to visualize the structure and flow in a system intuitively. This can allow one to more readily visualize an abstracted "bigger picture" of an already existing system, or streamline the process of designing a new one. I'd imagine saving time and frustration by bypassing (or rather delaying) some of the formalities in syntax and implementation of written languages.
 OO Design relies mainly on objects for its direction of structure. Objects can so readily be visualized by shapes containing data, and the flow of information by lines and arrows connecting those shapes. UML allows efficient construction of representations of the interactions that define a system.
 UML can conceptualize System Architecture and Development with the Functional Model; use case diagrams, Object Model; class diagrams, and Dynamic Model; interaction, state machine, or activity diagrams.
