@@ -13,3 +13,5 @@ UML can conceptualize System Architecture and Development with the Functional Mo
 You will find, visualized with UML, structural diagrams and behavioral diagrams.
 Class Notation will show the general attributes and operations of the class object. Object Notation will provide state and behavior information from an instance of the class, often for use in a use case diagram.
 The "Less is More", more actively hyperlinked and visual introduction to UML by LucidCharts I felt more faithfully reflected the philosophy of UML and lent itself to a more free approach to information gathering. Non-linear progression through the explanations seemed a natural way to learn and simultaneously experiment with LucidCharts.
+
+Youtube: https://youtu.be/iHJpDzrxtVo
