@@ -75,7 +75,7 @@ Seth Brunelle,    Professor Edward Cauthorn    Object-Oriented Programming    27
 > 	Steel requires expensive equipment to produce and mold. Software does not, at least not anymore.
 
 22.	Do you need to know everything about a project when you start to build software?
-> a.	It is unlikely that you will know everything about a project when you start to build software.
+> 	It is unlikely that you will know everything about a project when you start to build software.
 
 23.	How often can you change a project?
 > 	Depending on how you define ‘project’, it can change with every iteration, every individual function/aspect update, every deadline, every responsibility shift among members or teams. The limits on the rate of change of shifting requirements and implementation of adaptations should ideally be understood by the developer and the customer.
