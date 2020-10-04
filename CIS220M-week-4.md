@@ -4,21 +4,21 @@ Seth Brunelle,    Professor Edward Cauthorn    Object-Oriented Programming    27
 
 ## **SDLC**
 
-**1.	What does RAD stand for?**
-> a.	RAD stands for Rapid Application Development.
+**	What does RAD stand for?**
+>	RAD stands for Rapid Application Development.
 
-**2.	How does RAD differ from Traditional SDLC?**
-> a.	Traditional Waterfall SDLC builds a product from start to finish before presenting it to a customer. RAD develops through prototyping and interaction with the customer to develop a product that adapts to needs of the customer.
+**	How does RAD differ from Traditional SDLC?**
+> 	Traditional Waterfall SDLC builds a product from start to finish before presenting it to a customer. RAD develops through prototyping and interaction with the customer to develop a product that adapts to needs of the customer.
 
-**3.	When should you use a RAD application?**
-> a.	RAD is good for applications with low cost of potential failure of the application. Front-facing applications with high user interaction and need for user interfacing benefit from RAD because of the inherent process of prototyping, testing, feedback, and adjustment. Lower-level software or firmware in critical hardware may not be suited to RAD because a potential failure from a prototype in a system could reverberate and have consequences far beyond the scope of the application in development.
+**	When should you use a RAD application?**
+> 	RAD is good for applications with low cost of potential failure of the application. Front-facing applications with high user interaction and need for user interfacing benefit from RAD because of the inherent process of prototyping, testing, feedback, and adjustment. Lower-level software or firmware in critical hardware may not be suited to RAD because a potential failure from a prototype in a system could reverberate and have consequences far beyond the scope of the application in development.
 
-**4.	One of the problems with RAD programming is that it requires user involvement; why is that such a problem?**
-> a.	Users don’t always want to be involved. Users and engineers speak different languages and work on different timetables.
+**	One of the problems with RAD programming is that it requires user involvement; why is that such a problem?**
+> 	Users don’t always want to be involved. Users and engineers speak different languages and work on different timetables.
 
-**5.	This is a programming class, why should I learn anything about SDLC?**
-> a.	Regardless of title within a team, responsibilities shift and overlap. The work of an engineer isn’t all programming, and it may even be possible for a team member, leader, or organizer to spend the majority of their time interfacing between teams and clients or finding ways to streamline or automate development by reorganizing teams within a framework.
-> b.	While general programming skills are important on one hand, knowledge of SDLC is crucial for understanding one’s role. A role that may only exist for them is they have the mobility and knowledge to adapt.
+**	This is a programming class, why should I learn anything about SDLC?**
+> 	Regardless of title within a team, responsibilities shift and overlap. The work of an engineer isn’t all programming, and it may even be possible for a team member, leader, or organizer to spend the majority of their time interfacing between teams and clients or finding ways to streamline or automate development by reorganizing teams within a framework.
+> While general programming skills are important on one hand, knowledge of SDLC is crucial for understanding one’s role. A role that may only exist for them is they have the mobility and knowledge to adapt.
 
 **6.	What is the difference between the Big Bang Model and the Waterfall Model?**
 > a.	Waterfall Model is for large-scale projects with multiple separate teams working on different parts of the project. It begins with a known set of needs and parameters and finishes with a unified product. In between, each step must be completed before moving on to the next in this rigid structure.
