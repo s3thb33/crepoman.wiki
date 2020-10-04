@@ -1,13 +1,12 @@
-Seth Brunelle
+Seth Brunelle,    Professor Edward Cauthorn    Object-Oriented Programming
 
-***
-Professor Edward Cauthorn
-Object-Oriented Programming
 27 September 2020
 
-SDLC
+***
 
-1.	What does RAD stand for?
+## **SDLC**
+
+**1.	What does RAD stand for?**
 > a.	RAD stands for Rapid Application Development.
 
 2.	How does RAD differ from Traditional SDLC?
