@@ -1,4 +1,7 @@
-Seth Brunelle,    Professor Edward Cauthorn    Object-Oriented Programming    27 September 2020
+`Seth Brunelle`
+`Professor Edward Cauthorn`
+`Object-Oriented Programming`
+`27 September 2020`
 
 ***
 
