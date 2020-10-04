@@ -7,22 +7,23 @@ Seth Brunelle,    Professor Edward Cauthorn    Object-Oriented Programming    27
 **1.	What does RAD stand for?**
 >	RAD stands for Rapid Application Development.
 
-**	How does RAD differ from Traditional SDLC?**
+**2.	How does RAD differ from Traditional SDLC?**
 > 	Traditional Waterfall SDLC builds a product from start to finish before presenting it to a customer. RAD develops through prototyping and interaction with the customer to develop a product that adapts to needs of the customer.
 
-**	When should you use a RAD application?**
+**3.	When should you use a RAD application?**
 > 	RAD is good for applications with low cost of potential failure of the application. Front-facing applications with high user interaction and need for user interfacing benefit from RAD because of the inherent process of prototyping, testing, feedback, and adjustment. Lower-level software or firmware in critical hardware may not be suited to RAD because a potential failure from a prototype in a system could reverberate and have consequences far beyond the scope of the application in development.
 
-**	One of the problems with RAD programming is that it requires user involvement; why is that such a problem?**
+**4.	One of the problems with RAD programming is that it requires user involvement; why is that such a problem?**
 > 	Users don’t always want to be involved. Users and engineers speak different languages and work on different timetables.
 
-**	This is a programming class, why should I learn anything about SDLC?**
+**5.	This is a programming class, why should I learn anything about SDLC?**
 > 	Regardless of title within a team, responsibilities shift and overlap. The work of an engineer isn’t all programming, and it may even be possible for a team member, leader, or organizer to spend the majority of their time interfacing between teams and clients or finding ways to streamline or automate development by reorganizing teams within a framework.
 > While general programming skills are important on one hand, knowledge of SDLC is crucial for understanding one’s role. A role that may only exist for them is they have the mobility and knowledge to adapt.
 
 **6.	What is the difference between the Big Bang Model and the Waterfall Model?**
-> a.	Waterfall Model is for large-scale projects with multiple separate teams working on different parts of the project. It begins with a known set of needs and parameters and finishes with a unified product. In between, each step must be completed before moving on to the next in this rigid structure.
-> b.	Bing Bang Model is for very small teams working on small projects with very few known initial requirements. Needs may change during development and are implemented on-the-fly, potentially requiring complete revamping or overhauling of the project. The emphasis is on a fast turn-around, so all resources are focused on software development and coding.
+> 	Waterfall Model is for large-scale projects with multiple separate teams working on different parts of the project. It begins with a known set of needs and parameters and finishes with a unified product. In between, each step must be completed before moving on to the next in this rigid structure.
+
+>	Bing Bang Model is for very small teams working on small projects with very few known initial requirements. Needs may change during development and are implemented on-the-fly, potentially requiring complete revamping or overhauling of the project. The emphasis is on a fast turn-around, so all resources are focused on software development and coding.
 
 **7.	A ton of companies still use the Waterfall Model and they do it because it is simple, but why do you suppose it does not work so well for long ongoing projects?**
 > a.	Software is clay, not steel. And hardware is ever changing, especially in the age of phones and the internet of things. Everything is a subscription now: beyond software, to the backend development and services that enable sustainable deployment. Many commercial projects have such scope due to the internet that their survival depends on their continuous adaptation.
