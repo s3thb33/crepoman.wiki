@@ -6,7 +6,8 @@ Object-Oriented Programming
 SDLC
 
 1.	What does RAD stand for?
-a.	RAD stands for Rapid Application Development.
+> a.	RAD stands for Rapid Application Development.
+
 2.	How does RAD differ from Traditional SDLC?
 a.	Traditional Waterfall SDLC builds a product from start to finish before presenting it to a customer. RAD develops through prototyping and interaction with the customer to develop a product that adapts to needs of the customer.
 
