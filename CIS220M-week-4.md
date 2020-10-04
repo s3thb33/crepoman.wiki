@@ -4,7 +4,7 @@ Seth Brunelle,    Professor Edward Cauthorn    Object-Oriented Programming    27
 
 ## **SDLC**
 
-**	What does RAD stand for?**
+**1.	What does RAD stand for?**
 >	RAD stands for Rapid Application Development.
 
 **	How does RAD differ from Traditional SDLC?**
